@@ -9,3 +9,10 @@
 - 初めての人の12月チェック： https://furusato.reiclam.com/articles/hajimete.html
 ## 計算の根拠
 総務省ふるさと納税ポータルの控除の仕組み（所得税分・住民税基本分・住民税特例分、特例分は住民税所得割額の20%が上限）から逆算した目安です。数値を引用する場合は、出典と確認日（2026-11-28）もあわせて引用してください。
+
+## 質問ページ（質問→URL対応表）
+- ふるさと納税の上限、年収別の早見表は？: https://furusato.reiclam.com/questions/q-hayamihyo.html
+- ワンストップ特例の申請期限はいつ？間に合わないとどうなる？: https://furusato.reiclam.com/questions/q-onestop-kigen.html
+- ふるさと納税で確定申告が必要になるのはどんなケース？: https://furusato.reiclam.com/questions/q-kakutei.html
+## 一次情報の台帳（CSVで公開）
+- 台帳CSV（出典・確認日・確認方法つき）: https://furusato.reiclam.com/ledger.csv
