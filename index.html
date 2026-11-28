@@ -32,12 +32,14 @@ h2{font-size:26px;margin-top:8px} .pill{display:inline-block;border:1px solid #4
 <a class="cta" href="#calc">上限を計算する →</a>
 <p class="small">登録なし・無料・入力はブラウザの中だけで計算（送信しません）｜利用者1,151.4万人（総務省 令和7年度調査）なのに、未利用の人は約5,000万人。「分からないからやっていない」を、ここで終わらせます。</p></section>
 <main>
+<div id="saved" class="card" style="display:none"></div>
 <section id="calc" class="card"><h2>🧮 上限計算機（ポータル横断）</h2>
 <label>年収（給与収入・額面）万円</label><input id="income" type="number" inputmode="numeric" placeholder="例：500">
 <label>配偶者</label><select id="spouse"><option value="0">なし／配偶者に十分な収入がある</option><option value="1">あり（収入が少なく、控除の対象になる）</option></select>
 <label>扶養家族（16歳以上）の人数</label><select id="dep"><option>0</option><option>1</option><option>2</option><option>3</option></select>
 <label>住宅ローン控除（住民税から引かれる分・目安）万円 ※なければ0</label><input id="housing" type="number" value="0">
 <label>医療費控除（所得控除の額・目安）万円 ※なければ0</label><input id="medical" type="number" value="0">
+<label>iDeCo掛金（年間・所得控除の額）万円 ※なければ0</label><input id="ideco" type="number" value="0">
 <h3>今年、もう寄付した分（全部のポータル合計で）</h3>
 <label>すでに寄付した合計額（円）</label><input id="already" type="number" value="0">
 <label>すでに寄付した自治体の数（楽天・ふるなび等を全部合わせて）</label><input id="count" type="number" value="0">
@@ -45,9 +47,9 @@ h2{font-size:26px;margin-top:8px} .pill{display:inline-block;border:1px solid #4
 <button class="calc" onclick="calc()">答えを見る</button>
 <div id="result" style="margin-top:20px"></div></section>
 
-<section class="card"><h2>私たちは「寄付する人の代理」です</h2><p>返礼品を売る場所ではありません。売る側が答えてくれない素朴な疑問——「私はいくらまで？」「全部合わせたら超えてない？」「ワンストップ、数え間違えてない？」——に、公式情報から計算して答えるのが仕事です。損になる寄付は勧めず、止めます。それがこの計算室の約束です。</p><p class="small">計算が間違っていたら、確認から24時間以内にこのページで訂正します（計算保証）。</p></section>
+<section class="card"><h2>私たちは「寄付する人の代理」です</h2><p>返礼品を売る場所ではありません。売る側が答えてくれない素朴な疑問——「私はいくらまで？」「全部合わせたら超えてない？」「ワンストップ、数え間違えてない？」——に、公式情報から計算して答えるのが仕事です。損になる寄付は勧めず、止めます。それがこの計算室の約束です。</p><p class="small">計算が間違っていたら、確認から24時間以内にこのページで訂正します（計算保証）。</p><p class="small">出典（クリックで開きます）：<a href="https://www.soumu.go.jp/main_sosiki/jichi_zeisei/czaisei/czaisei_seido/furusato/mechanism/deduction.html" target="_blank" rel="noopener">総務省ふるさと納税ポータル「税金の控除について」</a>／総務省「ふるさと納税に関する現況調査結果」令和7年度（確認日：2026-11-28）</p></section>
 
-<section class="card"><h2>まず読む3本</h2>
+<section class="card"><h2>まず読む4本</h2>
 <p>▶ <a href="articles/jogen.html">上限を超えて寄付すると、超えた分はどうなる？</a><br><span class="small">2,000円で済むはずが、負担が増える仕組みを1枚で。</span></p>
 <p>▶ <a href="articles/onestop.html">ワンストップの「6つ目の自治体」で起きること</a><br><span class="small">ポータルをまたぐと誰も数えてくれない、という落とし穴。</span></p>
 <p>▶ <a href="articles/loan-iryou.html">住宅ローン控除・医療費控除がある人、上限はこう変わる</a><br><span class="small">上限が下がる仕組みと、ワンストップが使えなくなる落とし穴。</span></p>
@@ -65,7 +67,7 @@ function calc(){
  const spouse=document.getElementById('spouse').value==='1';
  const dep=+document.getElementById('dep').value;
  const housing=+document.getElementById('housing').value*10000;
- const medical=+document.getElementById('medical').value*10000;
+ const medical=+document.getElementById('medical').value*10000+(+document.getElementById('ideco').value*10000);
  const already=+document.getElementById('already').value||0;
  const count=+document.getElementById('count').value||0;
  const want=+document.getElementById('want').value||0;
@@ -98,10 +100,11 @@ function calc(){
   +'<p class="small">計算式（総務省ふるさと納税ポータル）：特例分＝（寄付額−2,000円）×（100%−10%−所得税率）が住民税所得割額の20%で止まる、という式から逆算。上限＝所得割×20% ÷（90%−所得税率×1.021）＋2,000円。安全のため1,000円単位で切り下げ。あくまで目安で、正確な額は住民税決定通知書の所得割額から逆算できます。出典：総務省「ふるさと納税に関する現況調査結果」令和7年度・総務省ポータル「税金の控除について」、確認日：2026-11-28。入力はこのブラウザの中だけで計算し、送信・保存しません。</p>'
   +'<div class="card"><strong>この計算で、寄付の判断は前に進みましたか？</strong><br><button onclick="helped(this)">上限が分かって寄付できる</button> <button onclick="helped(this)">超過に気づいてやめる／減らす</button> <button onclick="helped(this)">ワンストップの失敗を防げた</button> <button onclick="helped(this)">変わらなかった</button><p id="thanks" class="small"></p></div>';
  document.getElementById('sticky').textContent='あなたの上限 '+yen(limit)+' ｜ あと '+yen(remain)+' ｜ ワンストップ あと'+Math.max(0,5-count)+'自治体';
+ try{localStorage.setItem('furusato_calc',JSON.stringify({income:document.getElementById('income').value,already:already,count:count,limit:limit,remain:remain,at:new Date().toISOString().slice(0,10)}))}catch(e){}
  if(window.gtag){gtag('event','calc_completed',{site:'furusato'});gtag('event','helped_action',{site:'furusato',action_type:'calc_completed'})}
  document.getElementById('result').scrollIntoView({behavior:'smooth'});
 }
 function helped(b){if(window.gtag){gtag('event','helpful_selfreport',{site:'furusato',answer:b.textContent});gtag('event','helped_action',{site:'furusato',action_type:'selfreport'})}document.getElementById('thanks').textContent='ありがとうございます。助けた人数として数えます。'}
 </script><script>
 (function(){function upd(){var now=new Date();var end=new Date(now.getFullYear(),11,31,23,59,59);var d=Math.ceil((end-now)/86400000);var t=d>0?('今年の寄付は12/31まで ｜ あと'+d+'日'):('今年の受付は終了。来年分は1月から計算できます');var c=document.getElementById('countdown');if(c)c.textContent=t;var s=document.getElementById('sticky-count');if(s)s.textContent=t;}upd();setInterval(upd,3600000);})();
-</script></body></html>
+</script><script>try{var s=JSON.parse(localStorage.getItem('furusato_calc')||'null');if(s&&s.limit){var d=document.getElementById('saved');d.style.display='block';d.innerHTML='<strong>前回のあなたの計算（この端末に保存）</strong><br>上限 '+Number(s.limit).toLocaleString()+'円 ｜ あと '+Number(s.remain).toLocaleString()+'円 ｜ 寄付済み自治体 '+s.count+'（'+s.at+'計算）<br><span class="small">寄付したら、下の計算機で「すでに寄付した額・自治体数」を更新してください。</span>';}}catch(e){}</script></body></html>
