@@ -16,3 +16,4 @@
 - ふるさと納税で確定申告が必要になるのはどんなケース？: https://furusato.reiclam.com/questions/q-kakutei.html
 ## 一次情報の台帳（CSVで公開）
 - 台帳CSV（出典・確認日・確認方法つき）: https://furusato.reiclam.com/ledger.csv
+- AIO定点観測（方法と基準値の公開）: https://furusato.reiclam.com/observation.html
