@@ -1,7 +1,7 @@
 <!doctype html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>ふるさと納税の計算室｜寄付する前に、上限だけ確認しよう</title><meta name="description" content="年収を入れるだけで、実質負担2,000円で寄付できる上限・今年の残り・ワンストップの自治体数が分かります。ポータルをまたいでも合計で計算。損する寄付は止めます。">
 <meta property="og:title" content="ふるさと納税の計算室｜寄付する前に、上限だけ確認しよう"><meta property="og:description" content="年収を入れるだけで、実質負担2,000円で寄付できる上限・今年の残り・ワンストップの自治体数が分かります。ポータルをまたいでも合計で計算。損する寄付は止めます。"><meta property="og:type" content="website"><meta property="og:url" content="https://furusato.reiclam.com/">
-<link rel="canonical" href="https://furusato.reiclam.com/">
+<link rel="icon" href="favicon.svg" type="image/svg+xml"><meta property="og:image" content="https://furusato.reiclam.com/og.svg"><link rel="canonical" href="https://furusato.reiclam.com/">
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-LJGNWYFGK3"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','G-LJGNWYFGK3');</script>
 <style>
 :root{--bg:#07070d;--card:#12121c;--lime:#c6ff00;--cyan:#00e5ff;--pink:#ff3b6b;--txt:#f5f5f0;--mut:#a7a7b3}
@@ -47,6 +47,16 @@ h2{font-size:26px;margin-top:8px} .pill{display:inline-block;border:1px solid #4
 <button class="calc" onclick="calc()">答えを見る</button>
 <div id="result" style="margin-top:20px"></div></section>
 
+<section class="card"><h2>📄 住民税の通知書がある人は、こちらが正確です</h2>
+<p class="small">毎年6月ごろ届く「住民税決定通知書」に載っている<strong>所得割額</strong>が分かれば、年収からの推定よりずっと正確に逆算できます。</p>
+<label>住民税の所得割額（円）</label><input id="ntax" type="number" placeholder="例：300000">
+<label>あなたの所得税率</label><select id="nrate"><option value="0.05">5%（課税所得195万円以下）</option><option value="0.10" selected>10%（330万円以下）</option><option value="0.20">20%（695万円以下）</option><option value="0.23">23%（900万円以下）</option><option value="0.33">33%（1,800万円以下）</option><option value="0.40">40%（4,000万円以下）</option><option value="0.45">45%（4,000万円超）</option></select>
+<button class="calc" onclick="calcNotice()">通知書から計算する</button><div id="nresult" style="margin-top:16px"></div></section>
+<section class="card"><h2>よくある質問</h2>
+<p><strong>Q. 上限はポータルごとに別ですか？</strong><br>A. 違います。楽天・ふるなび・さとふる・直接寄付、全部の合計で1つの上限です。</p>
+<p><strong>Q. ワンストップの5自治体も合算ですか？</strong><br>A. 合算です。同じ自治体に何回寄付しても1つと数えます。</p>
+<p><strong>Q. 計算結果は正確ですか？</strong><br>A. 年収からの計算は目安です。通知書の所得割額から計算する上の方法がより正確です。最終的にはお住まいの自治体の案内をご確認ください。</p>
+<p><strong>Q. 入力した年収は送信されますか？</strong><br>A. 送信されません。計算は全部、このブラウザの中で完結します。結果はこの端末にだけ保存されます。</p></section>
 <section class="card"><h2>私たちは「寄付する人の代理」です</h2><p>返礼品を売る場所ではありません。売る側が答えてくれない素朴な疑問——「私はいくらまで？」「全部合わせたら超えてない？」「ワンストップ、数え間違えてない？」——に、公式情報から計算して答えるのが仕事です。損になる寄付は勧めず、止めます。それがこの計算室の約束です。</p><p class="small">計算が間違っていたら、確認から24時間以内にこのページで訂正します（計算保証）。</p><p class="small">出典（クリックで開きます）：<a href="https://www.soumu.go.jp/main_sosiki/jichi_zeisei/czaisei/czaisei_seido/furusato/mechanism/deduction.html" target="_blank" rel="noopener">総務省ふるさと納税ポータル「税金の控除について」</a>／総務省「ふるさと納税に関する現況調査結果」令和7年度（確認日：2026-11-28）</p></section>
 
 <section class="card"><h2>まず読む4本</h2>
@@ -107,4 +117,4 @@ function calc(){
 function helped(b){if(window.gtag){gtag('event','helpful_selfreport',{site:'furusato',answer:b.textContent});gtag('event','helped_action',{site:'furusato',action_type:'selfreport'})}document.getElementById('thanks').textContent='ありがとうございます。助けた人数として数えます。'}
 </script><script>
 (function(){function upd(){var now=new Date();var end=new Date(now.getFullYear(),11,31,23,59,59);var d=Math.ceil((end-now)/86400000);var t=d>0?('今年の寄付は12/31まで ｜ あと'+d+'日'):('今年の受付は終了。来年分は1月から計算できます');var c=document.getElementById('countdown');if(c)c.textContent=t;var s=document.getElementById('sticky-count');if(s)s.textContent=t;}upd();setInterval(upd,3600000);})();
-</script><script>try{var s=JSON.parse(localStorage.getItem('furusato_calc')||'null');if(s&&s.limit){var d=document.getElementById('saved');d.style.display='block';d.innerHTML='<strong>前回のあなたの計算（この端末に保存）</strong><br>上限 '+Number(s.limit).toLocaleString()+'円 ｜ あと '+Number(s.remain).toLocaleString()+'円 ｜ 寄付済み自治体 '+s.count+'（'+s.at+'計算）<br><span class="small">寄付したら、下の計算機で「すでに寄付した額・自治体数」を更新してください。</span>';}}catch(e){}</script></body></html>
+</script><script>try{var s=JSON.parse(localStorage.getItem('furusato_calc')||'null');if(s&&s.limit){var d=document.getElementById('saved');d.style.display='block';d.innerHTML='<strong>前回のあなたの計算（この端末に保存）</strong><br>上限 '+Number(s.limit).toLocaleString()+'円 ｜ あと '+Number(s.remain).toLocaleString()+'円 ｜ 寄付済み自治体 '+s.count+'（'+s.at+'計算）<br><span class="small">寄付したら、下の計算機で「すでに寄付した額・自治体数」を更新してください。</span>';}}catch(e){}</script><script>function calcNotice(){var s=+document.getElementById('ntax').value;var r=+document.getElementById('nrate').value;if(!s){alert('所得割額を入れてください');return}var lim=Math.floor((s*0.20/(0.90-r*1.021)+2000)/1000)*1000;document.getElementById('nresult').innerHTML='<p class="small">通知書からの上限（目安）</p><div class="big">'+lim.toLocaleString()+'円</div><p class="small">式：所得割額×20%÷（90%−所得税率×1.021）＋2,000円。安全のため1,000円単位で切り下げ。</p>';if(window.gtag){gtag('event','calc_completed',{site:'furusato',mode:'notice'});gtag('event','helped_action',{site:'furusato',action_type:'calc_completed'})}}</script></body></html>
