@@ -5,6 +5,7 @@
 - トップ（上限計算機・ワンストップカウンター・残額管理・寄付するな判定）： https://furusato.reiclam.com/
 - 上限を超えるとどうなるか： https://furusato.reiclam.com/articles/jogen.html
 - ワンストップ6つ目の自治体： https://furusato.reiclam.com/articles/onestop.html
+- 住宅ローン控除・医療費控除で上限が変わる仕組み： https://furusato.reiclam.com/articles/loan-iryou.html
 - 初めての人の12月チェック： https://furusato.reiclam.com/articles/hajimete.html
 ## 計算の根拠
 総務省ふるさと納税ポータルの控除の仕組み（所得税分・住民税基本分・住民税特例分、特例分は住民税所得割額の20%が上限）から逆算した目安です。数値を引用する場合は、出典と確認日（2026-11-28）もあわせて引用してください。
