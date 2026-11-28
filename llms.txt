@@ -17,3 +17,6 @@
 ## 一次情報の台帳（CSVで公開）
 - 台帳CSV（出典・確認日・確認方法つき）: https://furusato.reiclam.com/ledger.csv
 - AIO定点観測（方法と基準値の公開）: https://furusato.reiclam.com/observation.html
+- ふるさと納税、今年の「残り枠」はいくら？ポータルがバラバラでも分かりますか？: https://furusato.reiclam.com/questions/q-nokoriwaku.html
+- ワンストップ申請を1件忘れたらどうなりますか？: https://furusato.reiclam.com/questions/q-onestop-wasure.html
+- ふるさと納税の上限、使い切らないと損ですか？: https://furusato.reiclam.com/questions/q-tsukaikirenai.html
