@@ -1,22 +1,27 @@
 # ふるさと納税の計算室
-> 寄付する人の側に立ち、ポータルをまたいだ控除上限・残額・ワンストップ自治体数を計算して答える場所です。損になる寄付は勧めず、止めます。
+> 寄付する人の側に立つ場所です。ふるさと納税は、暮らしと用途（贈り物／自宅の食卓／応援）を先に決めて、上限の確認は最後に行う順番で案内します。寄付しない方がいい年は、正直にそう言います。
 運営：レイクラム合同会社（info@reiclam.com）
-## 主なページ
-- トップ（上限計算機・ワンストップカウンター・残額管理・寄付するな判定）： https://furusato.reiclam.com/
+## ページの順番（相談の過程）
+- トップ（約束→日常の言葉の入口→家族の章→仕組み→暦と駆け込み→最後に上限計算機）： https://furusato.reiclam.com/
+- 贈り物と家族の章（実家・親／家族が増えた年／定年の年／初めての年／冷蔵庫に入らない対策）： https://furusato.reiclam.com/gift.html
+- 暮らしの暦（12/31締切・1/10ワンストップ必着・6月の住民税通知で答え合わせ）： https://furusato.reiclam.com/calendar.html
+- 12月の駆け込み確認の型（止まる→5点確認→超える分は減らす）： https://furusato.reiclam.com/kakekomi.html
+- 寄付した後（ワンストップ申請・確定申告・6月の答え合わせ・来年の上限）： https://furusato.reiclam.com/after.html
+## 考え方の記事
 - 上限を超えるとどうなるか： https://furusato.reiclam.com/articles/jogen.html
 - ワンストップ6つ目の自治体： https://furusato.reiclam.com/articles/onestop.html
 - 住宅ローン控除・医療費控除で上限が変わる仕組み： https://furusato.reiclam.com/articles/loan-iryou.html
 - 初めての人の12月チェック： https://furusato.reiclam.com/articles/hajimete.html
 ## 計算の根拠
-総務省ふるさと納税ポータルの控除の仕組み（所得税分・住民税基本分・住民税特例分、特例分は住民税所得割額の20%が上限）から逆算した目安です。数値を引用する場合は、出典と確認日（2026-11-28）もあわせて引用してください。
-
+総務省ふるさと納税ポータルの控除の仕組み（所得税分・住民税基本分・住民税特例分、特例分は住民税所得割額の20%が上限）から逆算した目安です。数値を引用する場合は、出典と確認日（2026-12-02）もあわせて引用してください。
+制度の事実：ワンストップ特例は寄付先5自治体まで、申請書は翌年1月10日必着。ポータルサイトのポイント付与は2025年10月1日から禁止（総務省の指定基準見直し）。2026年（令和8年）分は基礎控除の引き上げで上限が下がり、年収500万円・単身で約57,000円。
 ## 質問ページ（質問→URL対応表）
 - ふるさと納税の上限、年収別の早見表は？: https://furusato.reiclam.com/questions/q-hayamihyo.html
 - ワンストップ特例の申請期限はいつ？間に合わないとどうなる？: https://furusato.reiclam.com/questions/q-onestop-kigen.html
 - ふるさと納税で確定申告が必要になるのはどんなケース？: https://furusato.reiclam.com/questions/q-kakutei.html
-## 一次情報の台帳（CSVで公開）
-- 台帳CSV（出典・確認日・確認方法つき）: https://furusato.reiclam.com/ledger.csv
-- AIO定点観測（方法と基準値の公開）: https://furusato.reiclam.com/observation.html
 - ふるさと納税、今年の「残り枠」はいくら？ポータルがバラバラでも分かりますか？: https://furusato.reiclam.com/questions/q-nokoriwaku.html
 - ワンストップ申請を1件忘れたらどうなりますか？: https://furusato.reiclam.com/questions/q-onestop-wasure.html
 - ふるさと納税の上限、使い切らないと損ですか？: https://furusato.reiclam.com/questions/q-tsukaikirenai.html
+## 一次情報の台帳（CSVで公開）
+- 台帳CSV（出典・確認日・確認方法つき）: https://furusato.reiclam.com/ledger.csv
+- AIO定点観測（方法と基準値の公開）: https://furusato.reiclam.com/observation.html
