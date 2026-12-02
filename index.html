@@ -56,6 +56,14 @@ table{border-collapse:collapse;width:100%}th,td{border:1px solid #cfcfcf;padding
 <p class="small">分からなくて当然です。まとまっていなくていい。あなたの言葉のまま、始めましょう。</p></div>
 </section>
 <main>
+<section><h2>今日は、どうしましたか？</h2>
+<div class="tiles">
+<a class="tile" href="#mechanism"><b>まだ分からない</b><span>仕組みから知りたい人は、税金が戻る流れの絵から</span></a>
+<a class="tile" href="gift.html"><b>候補で迷っている</b><span>贈る相手と暮らしの条件から、候補を一緒に絞ります</span></a>
+<a class="tile" href="#calc"><b>決まっているので確認したい</b><span>寄付先が決まっている人は、上限の確認へ直行できます</span></a>
+<a class="tile" href="after.html"><b>寄付した後で困っている</b><span>申請の締切と、6月の住民税の答え合わせはこちら</span></a>
+</div></section>
+
 <section><h2>こんな言葉からで大丈夫です</h2>
 <div class="tiles">
 <a class="tile" href="#mechanism"><b>「仕組みがよく分からない」</b><span>税金が戻る流れを、先に絵で見ます</span></a>
@@ -101,6 +109,22 @@ table{border-collapse:collapse;width:100%}th,td{border:1px solid #cfcfcf;padding
 <div id="saved" class="card" style="display:none"></div>
 <section id="calc" class="card"><h2>最後に、上限を確認する</h2>
 <p>贈る相手と使い道が見えてきたら、ここで上限を確認します。上限は「実質負担2,000円で寄付できる金額」の目安です。楽天でも、ふるなびでも、さとふるでも、<strong>全部のポータルを合わせた合計</strong>で1つの上限です。どこも自分のところの分しか見ていないので、合わせた確認は自分でするしかありません。</p>
+<div class="grid">
+<div class="card" style="margin:0"><strong>この計算で分かること</strong>
+<ul style="margin:8px 0 0;padding-left:20px">
+<li>給与収入をもとにした、控除上限の目安</li>
+<li>すでに寄付した分を引いた「今年あと寄付できる残り」</li>
+<li>ワンストップ特例が使える残りの自治体数</li>
+</ul></div>
+<div class="card" style="margin:0"><strong>この計算で分からないこと（個別条件・公式確認が必要です）</strong>
+<ul style="margin:8px 0 0;padding-left:20px">
+<li><strong>年金が中心の人</strong>：この計算機は給与収入が前提です。年金収入のみの人には当てはまりません</li>
+<li>給与以外の収入（事業・不動産・退職金・株式の売却益や配当）がある人</li>
+<li>年の途中で退職・転職した人、ふるさと納税以外の寄付金控除がある人</li>
+<li>社会保険料は収入の15%で見積もっています。実際の金額とずれると上限もずれます</li>
+</ul>
+<p class="small">当てはまる人は、下の「住民税の通知書から計算する」方法か、お住まいの自治体・税務署での確認をお願いします。</p></div>
+</div>
 <label>年収（給与収入・額面）万円</label><input id="income" type="number" inputmode="numeric" placeholder="例：500">
 <label>配偶者</label><select id="spouse"><option value="0">なし／配偶者に十分な収入がある</option><option value="1">あり（収入が少なく、控除の対象になる）</option></select>
 <label>扶養家族（16歳以上）の人数</label><select id="dep"><option>0</option><option>1</option><option>2</option><option>3</option></select>
@@ -131,6 +155,10 @@ table{border-collapse:collapse;width:100%}th,td{border:1px solid #cfcfcf;padding
 <p>寄付は、払った後が本番です。ワンストップの申請書は<strong>翌年1月10日必着</strong>。そして翌年6月、住民税の通知が届いたら、ちゃんと引かれているか答え合わせができます。</p>
 <p>▶ <a href="after.html">寄付した後の手続きと答え合わせ</a></p>
 <p class="small">計算が間違っていたら、確認から24時間以内にこのページで訂正します（計算保証）。出典：<a href="https://www.soumu.go.jp/main_sosiki/jichi_zeisei/czaisei/czaisei_seido/furusato/mechanism/deduction.html" target="_blank" rel="noopener">総務省ふるさと納税ポータル「税金の控除について」</a>／総務省「ふるさと納税に関する現況調査結果」令和7年度（確認日：2026-12-02）</p></section>
+<section style="border:2px solid #1E7A46;background:#f3f7f4;padding:20px 24px;margin:22px 0"><h2 style="font-size:20px;margin:0 0 8px">困ったときの、公的な相談窓口</h2>
+<p style="margin:6px 0">寄付の手続きや返礼品のことで困ったら、公的な窓口に無料で相談できます。</p>
+<p style="margin:6px 0"><strong>消費者ホットライン 188</strong>（全国共通・消費者庁）：身近な消費生活相談窓口につながります。<br><strong>税金の控除の最終確認</strong>：お住まいの自治体・税務署の窓口が確実です。</p>
+<p style="margin:6px 0;color:#5c5c5c;font-size:13px">出典：消費者庁「消費者ホットライン」（確認日：2026-12-02）</p></section>
 </main><div id="sticky" class="sticky">まず暮らしと用途、それから上限 ｜ <span id="sticky-count">今年の寄付は12/31まで</span></div>
 <footer>運営：レイクラム合同会社（info@reiclam.com）｜ <a href="privacy.html">個人情報について</a> ｜ <a href="observation.html">AIO定点観測</a> ｜ <a href="ledger.csv">台帳CSV</a> ｜ 本サイトの計算は目安です。正確な控除額はお住まいの自治体・税務署にご確認ください。出典：総務省ふるさと納税ポータル、総務省「ふるさと納税に関する現況調査結果」令和7年度（確認日：2026-12-02）</footer>
 <script>
