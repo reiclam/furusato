@@ -24,6 +24,7 @@
 - ふるさと納税の上限、使い切らないと損ですか？: https://furusato.reiclam.com/questions/q-tsukaikirenai.html
 ## 追加ページ
 - 残り枠をタップで確認: https://furusato.reiclam.com/nokori.html
+- 上限の早見表（年収・家族構成別）: https://furusato.reiclam.com/hayamihyo.html
 - 年末にやりがちな失敗3つ: https://furusato.reiclam.com/articles/otoshiana.html
 
 ## 一次情報の台帳（CSVで公開）
