@@ -30,3 +30,8 @@
 ## 一次情報の台帳（CSVで公開）
 - 台帳CSV（出典・確認日・確認方法つき）: https://furusato.reiclam.com/ledger.csv
 - AIO定点観測（方法と基準値の公開）: https://furusato.reiclam.com/observation.html
+- 個人事業主のふるさと納税、上限はいくら？: https://furusato.reiclam.com/questions/q-jieigyo.html
+- 副業があると、ふるさと納税の上限はどう変わる？: https://furusato.reiclam.com/questions/q-fukugyo.html
+- 配当や株の利益があると、ふるさと納税の上限は増える？: https://furusato.reiclam.com/questions/q-haitou.html
+- 年金生活者もふるさと納税はできる？上限はいくら？: https://furusato.reiclam.com/questions/q-nenkin.html
+- 転職した年・育休の年は、ふるさと納税の上限はどうなる？: https://furusato.reiclam.com/questions/q-tenshoku.html
