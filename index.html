@@ -250,7 +250,7 @@ function calc(){
  const excessSelf = want>remain ? (want-remain) : 0;
  let verdict='';
  if(limit===0){verdict='<div class="stop"><strong>⛔ 今は寄付しないでください</strong><br>住民税の所得割がほぼ出ない計算です。この状態で寄付しても、2,000円を超える分が戻らず、寄付額のほぼ全額が自己負担になります。</div>'}
- else if(want && want>remain){verdict='<div class="stop"><strong>⛔ その寄付、止めてください</strong><br>上限を超える分 <b>'+yen(excessSelf)+'</b> は戻ってきません。実質負担は2,000円ではなく <b>'+yen(2000+excessSelf)+'</b> になります。寄付額を '+yen(remain)+' 以内に下げてください。</div>'}
+ else if(want && want>remain){verdict='<div class="stop"><strong>⛔ その寄付、止めてください</strong><br>上限を超える分 <b>'+yen(excessSelf)+'</b> は戻ってきません。実質負担は<b>'+yen(2000+excessSelf)+'</b> になります。寄付額を '+yen(remain)+' 以内に下げてください。</div>'}
  else if(want){verdict='<div class="ok"><strong>✅ 上限の範囲内です</strong><br>その寄付なら、実質負担2,000円の範囲に収まる計算です（目安）。</div>'}
  let one='';
  if(count>=6){one='<div class="stop"><strong>⚠️ ワンストップは使えません</strong><br>寄付先がすでに '+count+' 自治体です。ワンストップ特例は5自治体まで。今年の分は確定申告が必要です。</div>'}
